@@ -1,0 +1,348 @@
+{
+  "time_unit": "ms",
+  "machines": {
+    "Apple M3 Pro": {
+      "cores": 12,
+      "ram": "18 GB",
+      "problems_times": {
+        "Amicable Numbers": 93,
+        "Champernownes Constant": 8,
+        "Circular Primes": 453,
+        "Coded Triangle Numbers": 6,
+        "Coin Sums": 21,
+        "Consecutive Prime Sum": 426,
+        "Counting Sundays": 2,
+        "Digit Cancelling Fractions": 6,
+        "Digit Fifth Powers": 80,
+        "Distinct Powers": 9,
+        "Distinct Primes Factors": 114,
+        "Even Fibonacci Numbers": 0,
+        "Factorial Digit Sum": 0,
+        "First Thounsand Digits Fibonacci Number": 60,
+        "Goldbachs Other Conjecture": 35,
+        "Highly Divisible Triangular Number": 39,
+        "Integer Right Triangles": 9,
+        "Large Sum": 2,
+        "Largest Palindrome Product": 26,
+        "Largest Prime Factor": 34,
+        "Largest Product In A Grid": 9,
+        "Largest Product In A Series": 8,
+        "Lattice Paths": 0,
+        "Lexicographic Permutations": 84,
+        "Longest Collatz Sequence": 305,
+        "Maximum Path Sum I": 0,
+        "Multiples Of3 And5": 0,
+        "Names Scores": 8,
+        "Non Abundant Sums": 627,
+        "Number Letter Counts": 4,
+        "Number Spiral Diagonals": 1,
+        "Pandigital Multiples": 19,
+        "Pandigital Prime": 4,
+        "Pandigital Products": 241,
+        "Pentagon Numbers": 28,
+        "Power Digit Sum": 13,
+        "Prime Permutations": 3,
+        "Quadratic Primes": 40,
+        "Reciprocal Cycles": 0,
+        "Self Powers": 13,
+        "Smallest Multiple": 36,
+        "Special Pythagorean Triplet": 11,
+        "Substring Divisibility": 165,
+        "Sum Square Difference": 0,
+        "Summation Of Primes": 33,
+        "Ten Thousand And One Prime": 3,
+        "Triangular Pentagonal And Hexagonal": 1,
+        "Truncatable Primes": 13
+      }
+    },
+    "Apple M1 Pro": {
+      "cores": 10,
+      "ram": "32 GB",
+      "problems_times": {
+        "Amicable Numbers": 116,
+        "Coin Sums": 28,
+        "Counting Sundays": 3,
+        "Digit Fifth Powers": 272,
+        "Distinct Powers": 13,
+        "Even Fibonacci Numbers": 0,
+        "Factorial Digit Sum": 0,
+        "First Thounsand Digits Fibonacci Number": 77,
+        "Highly Divisible Triangular Number": 46,
+        "Large Sum": 3,
+        "Largest Palindrome Product": 30,
+        "Largest Prime Factor": 35,
+        "Largest Product In A Grid": 11,
+        "Largest Product In A Series": 9,
+        "Lattice Paths": 0,
+        "Lexicographic Permutations": 129,
+        "Longest Collatz Sequence": 472,
+        "Maximum Path Sum I": 0,
+        "Multiples Of 3 And 5": 0,
+        "Names Scores": 13,
+        "Non Abundant Sums": 440,
+        "Number Letter Counts": 5,
+        "Number Spiral Diagonals": 1,
+        "Power Digit Sum": 16,
+        "Quadratic Primes": 58,
+        "Reciprocal Cycles": 1,
+        "Smallest Multiple": 45,
+        "Special Pythagorean Triplet": 16,
+        "Sum Square Difference": 0,
+        "Summation Of Primes": 40,
+        "Ten Thousand And One Prime": 4
+      }
+    },
+    "AMD Ryzen 7 5700U with Radeon Graphics": {
+      "cores": "16",
+      "ram": "15.0 GB",
+      "problems_times": {
+        "Amicable Numbers": 387.0,
+        "Champernownes Constant": 20.0,
+        "Circular Primes": 1754.0,
+        "Coded Triangle Numbers": 13.0,
+        "Coin Sums": 68.0,
+        "Consecutive Prime Sum": 1119.0,
+        "Counting Sundays": 6.0,
+        "Digit Cancelling Fractions": 12.0,
+        "Digit Fifth Powers": 68.0,
+        "Distinct Powers": 18.0,
+        "Distinct Primes Factors": 368.0,
+        "Even Fibonacci Numbers": 0.0,
+        "Factorial Digit Sum": 0.0,
+        "First Thounsand Digits Fibonacci Number": 112.0,
+        "Goldbachs Other Conjecture": 75.0,
+        "Highly Divisible Triangular Number": 332.0,
+        "Integer Right Triangles": 14.0,
+        "Large Sum": 4.0,
+        "Largest Palindrome Product": 46.0,
+        "Largest Prime Factor": 67.0,
+        "Largest Product In A Grid": 22.0,
+        "Largest Product In A Series": 29.0,
+        "Lattice Paths": 0.0,
+        "Lexicographic Permutations": 179.0,
+        "Longest Collatz Sequence": 751.0,
+        "Maximum Path Sum I": 1.0,
+        "Multiples Of 3 And 5": 1.0,
+        "Names Scores": 14.0,
+        "Non Abundant Sums": 964.0,
+        "Number Letter Counts": 9.0,
+        "Number Spiral Diagonals": 6.0,
+        "Pandigital Multiples": 41.0,
+        "Pandigital Prime": 11.0,
+        "Pandigital Products": 593.0,
+        "Pentagon Numbers": 65.0,
+        "Power Digit Sum": 22.0,
+        "Prime Permutations": 7.0,
+        "Quadratic Primes": 116.0,
+        "Reciprocal Cycles": 1.0,
+        "Self Powers": 22.0,
+        "Smallest Multiple": 552.0,
+        "Special Pythagorean Triplet": 39.0,
+        "Substring Divisibility": 434.0,
+        "Sum Square Difference": 0.0,
+        "Summation Of Primes": 208.0,
+        "Ten Thousand And One Prime": 17.0,
+        "Triangular Pentagonal And Hexagonal": 2.0,
+        "Truncatable Primes": 26.0
+      }
+    }
+  },
+  "problems": {
+    "Amicable Numbers": {
+      "file": "src/main/kotlin/AmicableNumbers.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Champernownes Constant": {
+      "file": "src/main/kotlin/ChampernownesConstant.kt",
+      "last_update": "2025, abr. 08"
+    },
+    "Circular Primes": {
+      "file": "src/main/kotlin/CircularPrimes.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Coded Triangle Numbers": {
+      "file": "src/main/kotlin/CodedTriangleNumbers.kt",
+      "last_update": "2025, abr. 15"
+    },
+    "Coin Sums": {
+      "file": "src/main/kotlin/CoinSums.kt",
+      "last_update": "2023, jul. 14"
+    },
+    "Consecutive Prime Sum": {
+      "file": "src/main/kotlin/ConsecutivePrimeSum.kt",
+      "last_update": "2025, abr. 24"
+    },
+    "Counting Sundays": {
+      "file": "src/main/kotlin/CountingSundays.kt",
+      "last_update": "2022, out. 26"
+    },
+    "Digit Cancelling Fractions": {
+      "file": "src/main/kotlin/DigitCancellingFractions.kt",
+      "last_update": "2025, abr. 01"
+    },
+    "Digit Fifth Powers": {
+      "file": "src/main/kotlin/DigitFifthPowers.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Distinct Powers": {
+      "file": "src/main/kotlin/DistinctPowers.kt",
+      "last_update": "2023, jul. 12"
+    },
+    "Distinct Primes Factors": {
+      "file": "src/main/kotlin/DistinctPrimesFactors.kt",
+      "last_update": "2025, abr. 22"
+    },
+    "Even Fibonacci Numbers": {
+      "file": "src/main/kotlin/EvenFibonacciNumbers.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Factorial Digit Sum": {
+      "file": "src/main/kotlin/FactorialDigitSum.kt",
+      "last_update": "2023, jun. 30"
+    },
+    "First Thounsand Digits Fibonacci Number": {
+      "file": "src/main/kotlin/FirstThounsandDigitsFibonacciNumber.kt",
+      "last_update": "2023, jul. 07"
+    },
+    "Goldbachs Other Conjecture": {
+      "file": "src/main/kotlin/GoldbachsOtherConjecture.kt",
+      "last_update": "2025, abr. 22"
+    },
+    "Highly Divisible Triangular Number": {
+      "file": "src/main/kotlin/HighlyDivisibleTriangularNumber.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Integer Right Triangles": {
+      "file": "src/main/kotlin/IntegerRightTriangles.kt",
+      "last_update": "2025, abr. 08"
+    },
+    "Large Sum": {
+      "file": "src/main/kotlin/LargeSum.kt",
+      "last_update": "2025, abr. 01"
+    },
+    "Largest Palindrome Product": {
+      "file": "src/main/kotlin/LargestPalindromeProduct.kt",
+      "last_update": "2025, abr. 01"
+    },
+    "Largest Prime Factor": {
+      "file": "src/main/kotlin/LargestPrimeFactor.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Largest Product In A Grid": {
+      "file": "src/main/kotlin/LargestProductInAGrid.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Largest Product In A Series": {
+      "file": "src/main/kotlin/LargestProductInASeries.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Lattice Paths": {
+      "file": "src/main/kotlin/LatticePaths.kt",
+      "last_update": "2022, nov. 07"
+    },
+    "Lexicographic Permutations": {
+      "file": "src/main/kotlin/LexicographicPermutations.kt",
+      "last_update": "2023, jul. 06"
+    },
+    "Longest Collatz Sequence": {
+      "file": "src/main/kotlin/LongestCollatzSequence.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Maximum Path Sum I": {
+      "file": "src/main/kotlin/MaximumPathSumI.kt",
+      "last_update": "2023, mai. 29"
+    },
+    "Multiples Of3 And5": {
+      "file": "src/main/kotlin/MultiplesOf3And5.kt",
+      "last_update": "2022, out. 24"
+    },
+    "Names Scores": {
+      "file": "src/main/kotlin/NamesScores.kt",
+      "last_update": "2023, jun. 30"
+    },
+    "Non Abundant Sums": {
+      "file": "src/main/kotlin/NonAbundantSums.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Number Letter Counts": {
+      "file": "src/main/kotlin/NumberLetterCounts.kt",
+      "last_update": "2022, nov. 18"
+    },
+    "Number Spiral Diagonals": {
+      "file": "src/main/kotlin/NumberSpiralDiagonals.kt",
+      "last_update": "2023, jul. 12"
+    },
+    "Pandigital Multiples": {
+      "file": "src/main/kotlin/PandigitalMultiples.kt",
+      "last_update": "2025, abr. 04"
+    },
+    "Pandigital Prime": {
+      "file": "src/main/kotlin/PandigitalPrime.kt",
+      "last_update": "2025, abr. 10"
+    },
+    "Pandigital Products": {
+      "file": "src/main/kotlin/PandigitalProducts.kt",
+      "last_update": "2025, abr. 01"
+    },
+    "Pentagon Numbers": {
+      "file": "src/main/kotlin/PentagonNumbers.kt",
+      "last_update": "2025, abr. 17"
+    },
+    "Power Digit Sum": {
+      "file": "src/main/kotlin/PowerDigitSum.kt",
+      "last_update": "2022, nov. 17"
+    },
+    "Prime Permutations": {
+      "file": "src/main/kotlin/PrimePermutations.kt",
+      "last_update": "2025, abr. 23"
+    },
+    "Quadratic Primes": {
+      "file": "src/main/kotlin/QuadraticPrimes.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Reciprocal Cycles": {
+      "file": "src/main/kotlin/ReciprocalCycles.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Self Powers": {
+      "file": "src/main/kotlin/SelfPowers.kt",
+      "last_update": "2025, abr. 23"
+    },
+    "Smallest Multiple": {
+      "file": "src/main/kotlin/SmallestMultiple.kt",
+      "last_update": "2022, out. 24"
+    },
+    "Special Pythagorean Triplet": {
+      "file": "src/main/kotlin/SpecialPythagoreanTriplet.kt",
+      "last_update": "2022, out. 24"
+    },
+    "Substring Divisibility": {
+      "file": "src/main/kotlin/SubstringDivisibility.kt",
+      "last_update": "2025, abr. 16"
+    },
+    "Sum Square Difference": {
+      "file": "src/main/kotlin/SumSquareDifference.kt",
+      "last_update": "2022, out. 24"
+    },
+    "Summation Of Primes": {
+      "file": "src/main/kotlin/SummationOfPrimes.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Ten Thousand And One Prime": {
+      "file": "src/main/kotlin/TenThousandAndOnePrime.kt",
+      "last_update": "2025, abr. 03"
+    },
+    "Triangular Pentagonal And Hexagonal": {
+      "file": "src/main/kotlin/TriangularPentagonalAndHexagonal.kt",
+      "last_update": "2025, abr. 21"
+    },
+    "Truncatable Primes": {
+      "file": "src/main/kotlin/TruncatablePrimes.kt",
+      "last_update": "2025, abr. 04"
+    },
+    "Multiples Of 3 And 5": {
+      "file": "src/main/kotlin/MultiplesOf3And5.kt",
+      "last_update": "2022, Oct 24"
+    }
+  }
+}
