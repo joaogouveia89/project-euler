@@ -2,7 +2,7 @@ import base.*
 import java.math.BigInteger
 
 class LychrelNumbers: Solution { 
-	override val rightSolution = 0L /* ENTER HERE THE SOLUTION RESULT */
+	override val rightSolution = 249L
 
 	private fun String.isPalindrome(): Boolean =
 			reversed() == this
